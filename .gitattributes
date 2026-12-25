@@ -1,2 +1,3 @@
+# Crystal core is the primary language of this agent; index.html is generated.
 *.cr linguist-language=Crystal
 index.html linguist-generated=true
